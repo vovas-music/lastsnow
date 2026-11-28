@@ -7,8 +7,8 @@ On the site: https://vovazakharov.com/music/songs/last-snow
 ## Files
 
 - `Последний снег_mix.flac` — the mix, unmastered: what the master was made from.
-- `lastsnow_master.flac` — the master, as the site plays it, picked in a blind test.
-- `lastsnow_master.master.mp3` — its 320k MP3 copy, which the site streams.
+- `Грёбаный бал - Последний снег.flac` — the master, as the site plays it, picked in a blind test.
+- `Грёбаный бал - Последний снег.mp3` — its 320k MP3 copy, which the site streams.
 - `Последний снег.flac` — Vova’s own master, made in Reaper; the blind test passed it over.
 - `mastering/` — the script that made the master: `master.py`, the `spectrum.py` it imports, and their `requirements.txt`.
 
